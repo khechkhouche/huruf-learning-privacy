@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huruf Learning — Politique de confidentialité / Privacy policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --emerald: #1E8C73; --deep: #0F5E4D; --saffron: #F2A93B; --coral: #E4572E;
+    --sky: #3B82C4; --violet: #7B5EA7; --leaf: #6BA54A;
+    --bg: #FFF8E8; --card: #FFFFFF; --text: #1F2D2A; --muted: #5B6B66;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #10201C; --card: #172B26; --text: #EAF3F0; --muted: #A9BDB7; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--text); background-color: var(--bg);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    /* soft diamond pattern */
+    background-image:
+      linear-gradient(135deg, #1E8C7310 25%, transparent 25%),
+      linear-gradient(225deg, #1E8C7310 25%, transparent 25%),
+      linear-gradient(45deg, #F2A93B10 25%, transparent 25%),
+      linear-gradient(315deg, #F2A93B10 25%, var(--bg) 25%);
+    background-size: 48px 48px; background-position: 24px 0, 24px 0, 0 0, 0 0;
+  }
+  header.hero {
+    position: relative; overflow: hidden; text-align: center; color: #fff;
+    padding: 40px 16px 56px;
+    background:
+      radial-gradient(circle at 20% 20%, #F2A93B55, transparent 40%),
+      radial-gradient(circle at 85% 80%, #3B82C455, transparent 40%),
+      linear-gradient(135deg, var(--deep), var(--emerald));
+  }
+  /* eight-point star pattern over the header */
+  header.hero::before {
+    content: ""; position: absolute; inset: 0; opacity: .16;
+    background:
+      repeating-conic-gradient(from 0deg at 50% 50%, #fff 0 5deg, transparent 5deg 45deg);
+    background-size: 64px 64px;
+    -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 56%);
+            mask-image: radial-gradient(circle, #000 55%, transparent 56%);
+    -webkit-mask-size: 64px 64px; mask-size: 64px 64px;
+  }
+  header.hero > * { position: relative; }
+  .arabic { font-size: 3.2rem; line-height: 1.2; font-weight: 700; direction: rtl; margin: 0; text-shadow: 0 3px 0 #0003; }
+  header.hero p.tag { margin: .2rem 0 1.2rem; opacity: .92; }
+  nav { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; }
+  nav a {
+    color: var(--deep); background: #fff; text-decoration: none; font-weight: 700;
+    padding: .45rem 1.1rem; border-radius: 999px; box-shadow: 0 2px 0 #0003;
+  }
+  nav a:nth-child(2) { background: var(--saffron); }
+  main { max-width: 780px; margin: -28px auto 0; padding: 0 16px 56px; position: relative; }
+  section {
+    background: var(--card); border-radius: 24px; padding: 28px 22px 22px; margin-bottom: 28px;
+    box-shadow: 0 6px 0 #0F5E4D22, 0 10px 30px #0001; border-top: 8px solid var(--emerald);
+  }
+  section#en { border-top-color: var(--saffron); box-shadow: 0 6px 0 #F2A93B33, 0 10px 30px #0001; }
+  h1 { font-size: 1.6rem; margin: 0 0 .3rem; color: var(--deep); }
+  @media (prefers-color-scheme: dark) { h1 { color: #7FE0C6; } }
+  .meta {
+    color: var(--muted); font-size: .95rem; background: #1E8C7314; border-radius: 12px;
+    padding: .6rem .9rem; display: inline-block;
+  }
+  h2 {
+    display: inline-block; font-size: 1.05rem; margin: 1.6rem 0 .5rem; color: #fff;
+    background: var(--emerald); padding: .15rem .9rem; border-radius: 999px;
+  }
+  h2:nth-of-type(2) { background: var(--saffron); color: #3a2a00; }
+  h2:nth-of-type(3) { background: var(--coral); }
+  h2:nth-of-type(4) { background: var(--sky); }
+  h2:nth-of-type(5) { background: var(--violet); }
+  h2:nth-of-type(6) { background: var(--leaf); }
+  h2:nth-of-type(7) { background: var(--deep); }
+  h2:nth-of-type(8) { background: var(--coral); }
+  h2:nth-of-type(9) { background: var(--sky); }
+  ul { padding-left: 1.2rem; }
+  li::marker { color: var(--coral); }
+  li { margin: .25rem 0; }
+  a { color: var(--sky); font-weight: 600; }
+  strong { color: var(--deep); }
+  @media (prefers-color-scheme: dark) { strong { color: #7FE0C6; } }
+  hr { display: none; }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 0 16px 40px; }
+  footer .band {
+    height: 14px; margin: 0 auto 14px; max-width: 780px; border-radius: 8px;
+    background: repeating-linear-gradient(90deg, var(--emerald) 0 20px, var(--saffron) 20px 40px, var(--coral) 40px 60px, var(--sky) 60px 80px);
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <p class="arabic">حروف</p>
+  <h1 style="color:#fff;margin:0">Huruf Learning</h1>
+  <p class="tag">Politique de confidentialité · Privacy policy</p>
+  <nav><a href="#fr">Français</a><a href="#en">English</a></nav>
+</header>
+<main>
+
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité — Huruf Learning</h1>
+<p class="meta">Dernière mise à jour : 27 novembre 2026<br>
+Éditeur : MKBIZZZ — Contact : <a href="mailto:huruflearning@gmail.com">huruflearning@gmail.com</a></p>
+
+<h2>1. En bref</h2>
+<ul>
+<li>Huruf Learning est une application pour apprendre à lire et écrire l'alphabet arabe.</li>
+<li><strong>Aucun compte</strong> n'est demandé. Ta progression reste <strong>sur ton appareil</strong>.</li>
+<li>L'application est <strong>gratuite et financée par de la publicité</strong>. Un achat unique permet de la supprimer.</li>
+<li>Nous ne vendons aucune donnée.</li>
+</ul>
+
+<h2>2. Données enregistrées sur ton appareil</h2>
+<p>Elles ne quittent pas l'appareil et ne sont pas envoyées à l'éditeur :</p>
+<ul>
+<li>les prénoms ou pseudos saisis (profil de l'adulte et profils enfants) ;</li>
+<li>ta progression (lettres apprises, étoiles, jeux terminés, badges, série de jours) ;</li>
+<li>tes réglages (thème, langue, objectif du jour, heure du rappel).</li>
+</ul>
+<p>Tu peux tout effacer en supprimant les données de l'application dans les réglages Android, ou en la désinstallant. Un profil enfant peut être supprimé depuis Paramètres.</p>
+
+<h2>3. Publicité</h2>
+<p>L'application affiche des publicités fournies par <strong>Google AdMob</strong>. Pour les afficher, Google peut collecter et utiliser, selon tes choix et ta région, des données telles que l'identifiant publicitaire de l'appareil, l'adresse IP, des informations sur l'appareil et sur l'usage des annonces. Le détail est décrit par Google : <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+<ul>
+<li><strong>Consentement</strong> : dans l'Espace économique européen et au Royaume-Uni, un formulaire de consentement (Google UMP) s'affiche au premier lancement. Tu peux revoir ton choix dans Paramètres → « Mes choix de publicité ».</li>
+<li><strong>Refus</strong> : l'application est gratuite grâce aux publicités. Si un adulte ou un adolescent refuse le consentement, l'accès à l'application peut être suspendu jusqu'à ce qu'il accepte ou achète la version sans publicité.</li>
+<li><strong>Profils enfants</strong> : les publicités sont <strong>non personnalisées</strong> et configurées pour un public d'enfants (traitement « destiné aux enfants » ; contenus adaptés). Aucun identifiant publicitaire personnalisé n'est utilisé pour eux.</li>
+</ul>
+
+<h2>4. Achat « Version sans pub »</h2>
+<p>L'achat passe par Google Play. L'éditeur ne reçoit ni ton moyen de paiement ni tes coordonnées bancaires. L'application mémorise seulement que l'achat a été fait.</p>
+
+<h2>5. Notifications</h2>
+<p>Si tu actives le <strong>rappel quotidien</strong>, l'application programme une notification locale sur ton appareil à l'heure choisie. Aucune donnée n'est envoyée pour cela. Tu peux la désactiver dans Paramètres ou dans les réglages Android.</p>
+
+<h2>6. Enfants</h2>
+<p>Un adulte installe l'application, puis crée des profils enfants depuis Paramètres, derrière une question de calcul destinée aux parents. L'application ne demande à l'enfant aucune information personnelle ni compte, et n'a ni messagerie ni lien vers l'extérieur accessible sans cette question.</p>
+
+<h2>7. Partage des données</h2>
+<p>L'éditeur ne reçoit pas tes données de progression. Les seuls tiers impliqués sont Google (AdMob pour les annonces, Google Play pour l'achat).</p>
+
+<h2>8. Tes droits</h2>
+<p>À tout moment, tu peux modifier ton choix de publicité, supprimer les données de l'application et désactiver les notifications. Pour toute question ou demande liée aux données traitées par l'éditeur : <a href="mailto:huruflearning@gmail.com">huruflearning@gmail.com</a>.</p>
+
+<h2>9. Modifications</h2>
+<p>Cette politique peut évoluer ; la date de mise à jour ci-dessus sera modifiée.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy policy — Huruf Learning</h1>
+<p class="meta">Last updated: 27 November 2026<br>
+Publisher: MKBIZZZ — Contact: <a href="mailto:huruflearning@gmail.com">huruflearning@gmail.com</a></p>
+
+<h2>1. In short</h2>
+<ul>
+<li>Huruf Learning helps you learn to read and write the Arabic alphabet.</li>
+<li><strong>No account</strong> is required. Your progress stays <strong>on your device</strong>.</li>
+<li>The app is <strong>free and funded by ads</strong>. A one-time purchase removes them.</li>
+<li>We do not sell any data.</li>
+</ul>
+
+<h2>2. Data stored on your device</h2>
+<p>It never leaves the device and is not sent to the publisher:</p>
+<ul>
+<li>first names or nicknames you type (adult and child profiles);</li>
+<li>your progress (letters learned, stars, finished games, badges, daily streak);</li>
+<li>your settings (theme, language, daily goal, reminder time).</li>
+</ul>
+<p>You can erase everything by clearing the app data in Android settings or by uninstalling the app. A child profile can be deleted from Settings.</p>
+
+<h2>3. Ads</h2>
+<p>The app shows ads provided by <strong>Google AdMob</strong>. To display them, Google may collect and use, depending on your choices and region, data such as the device advertising ID, IP address, device information and information about ad usage. Google describes the details here: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
+<ul>
+<li><strong>Consent</strong>: in the European Economic Area and the United Kingdom, a consent form (Google UMP) is shown at first launch. You can review your choice in Settings → “My ad choices”.</li>
+<li><strong>Refusal</strong>: the app is free thanks to ads. If an adult or teen refuses consent, access to the app may be paused until they accept or buy the ad-free version.</li>
+<li><strong>Child profiles</strong>: ads are <strong>non-personalised</strong> and configured for a child audience (child-directed treatment; suitable content). No personalised advertising identifier is used for them.</li>
+</ul>
+
+<h2>4. “Ad-free version” purchase</h2>
+<p>The purchase goes through Google Play. The publisher does not receive your payment method or bank details. The app only remembers that the purchase was made.</p>
+
+<h2>5. Notifications</h2>
+<p>If you turn on the <strong>daily reminder</strong>, the app schedules a local notification on your device at the chosen time. No data is sent for this. You can turn it off in Settings or in Android settings.</p>
+
+<h2>6. Children</h2>
+<p>An adult installs the app, then creates child profiles from Settings, behind a sum meant for parents. The app asks the child for no personal information or account, and has no messaging or outward link reachable without that check.</p>
+
+<h2>7. Data sharing</h2>
+<p>The publisher does not receive your progress data. The only third parties involved are Google (AdMob for ads, Google Play for the purchase).</p>
+
+<h2>8. Your rights</h2>
+<p>At any time you can change your ad choice, delete the app data and turn off notifications. For any question or request about data processed by the publisher: <a href="mailto:huruflearning@gmail.com">huruflearning@gmail.com</a>.</p>
+
+<h2>9. Changes</h2>
+<p>This policy may change; the update date above will be changed.</p>
+</section>
+</main>
+<footer>
+  <div class="band"></div>
+  <p>© 2026 MKBIZZZ · <a href="mailto:huruflearning@gmail.com">huruflearning@gmail.com</a></p>
+</footer>
+</body>
+</html>
